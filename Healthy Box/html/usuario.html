@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Box</title>
+    <link rel="stylesheet" href="../css/style_usuario.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Healthy Box</div>
+        <nav id="menu">
+            <ul>
+                <li><a href="menu.html">Novidades</a></li>
+                <li><a href="minhasreceitas.html">Minhas Receitas</a></li>
+                <li><a href="agendamentos.html">Agendamentos</a></li>
+                <li><a href="sobrenos.html">Sobre nós</a></li>
+                <li><a href="usuario.html">Usuário</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="update-section" class="hidden">
+            <h2>Atualizar Informações</h2>
+            <form id="updateForm" method="POST" action="../backend/usuario.php">
+                <input type="text" name="nome" id="newName" placeholder="Novo Nome" required><br>
+                <input type="email" name="email" id="newEmail" placeholder="Novo Email" required><br>
+                <input type="tel" name="telefone" id="telefone" placeholder="(11) 91234-5678" maxlength="15"
+                    oninput="mascaraTelefone(this)" required><br>
+                <input type="password" name="senha" id="newPassword" placeholder="Nova Senha"><br>
+                <button type="submit">Salvar Alterações</button>
+            </form>
+        </section>
+
+
+    </main>
+
+    <script src="../js/usuario.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style_agendamentos.css">
+    <title>Minhas Receitas</title>
+  </head>
+
+<body>
+    <header>
+        <div class="logo">Healthy Box</div>
+        <nav id="menu">
+            <ul>
+                <li><a href="menu.html">Novidades</a></li>
+                <li><a href="minhasreceitas.html">Minhas Receitas</a></li>
+                <li><a href="agendamentos.html">Agendamentos</a></li>
+                <li><a href="sobrenos.html">Sobre nós</a></li>
+                <li><a href="usuario.html">Usuário</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <h2 class="titulo-agendamento">Faça seu agendamento no calendário.</h2>
+
+
+
+    <!-- usei esse modelo de calendario do site codigo facil 
+        https://codigofacil.com.br/criar-um-calendario-em-html-css-e-javascript/-->
+
+    <div class="calendario">
+        <!-- Controles para mudar mês e ano -->
+        <div class="controle">
+            <button onclick="menosAno(-1)">&#8592;</button>
+            <button onclick="mudarMes(-1)">&#8592;</button>
+            <span id="mes-ano">Carregando...</span>
+            <button onclick="mudarMes(1)">&#8594;</button>
+            <button onclick="maisAno(1)">&#8594;</button>
+
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Dom</th>
+                    <th>Seg</th>
+                    <th>Ter</th>
+                    <th>Qua</th>
+                    <th>Qui</th>
+                    <th>Sex</th>
+                    <th>Sáb</th>
+                </tr>
+            </thead>
+            <tbody id="dias-calendario">
+                <!-- Dias gerados dinamicamente -->
+            </tbody>
+        </table>
+    </div>
+
+
+
+    <!-- Campo para anotação -->
+
+    <div id="formulario-container" style="display:none;">
+        <form id="form-medicamento" method="POST" action="../backend/salvar_medicamento.php">
+            <h3>Informações sobre o Medicamento</h3>
+        
+            <label for="remedio">Medicamento:</label><br>
+            <input type="text" class="campo-form" id="remedio" name="remedio" placeholder="Nome do medicamento"><br><br>
+        
+            <label for="indicacao">Indicação:</label><br>
+            <input type="text" class="campo-form" id="indicacao" name="indicacao" placeholder="Qual a sua indicação"><br><br>
+        
+            <label for="dose">Dose:</label><br>
+            <input type="text" class="campo-form" id="dose" name="dose" placeholder="Dose do medicamento"><br><br>
+        
+            <label for="intervalo">Intervalo entre as doses:</label><br>
+            <input type="text" class="campo-form" id="intervalo" name="intervalo" placeholder="Intervalo entre as doses"><br><br>
+        
+            <label for="duracao">Duração do tratamento:</label><br>
+            <input type="text" class="campo-form" id="duracao" name="duracao" placeholder="Duração do tratamento"><br><br>
+        
+            <label for="forma">Forma de Administração:</label><br>
+            <input type="text" class="campo-form" id="forma" name="forma" placeholder="Comprimidos, líquidos, injeção, etc."><br><br>
+        
+            <label for="efeitos">Efeitos Colaterais:</label><br>
+            <input type="text" class="campo-form" id="efeitos" name="efeitos" placeholder="Possíveis efeitos colaterais"><br><br>
+        
+            <label for="contraindicacoes">Contraindicações:</label><br>
+            <input type="text" class="campo-form" id="contraindicacoes" name="contraindicacoes" placeholder="Situações em que é contraindicado"><br><br>
+        
+            <label for="interacoes">Interações Medicamentosas:</label><br>
+            <input type="text" class="campo-form" id="interacoes" name="interacoes" placeholder="Interações com outros medicamentos"><br><br>
+        
+            <label for="armazenamento">Armazenamento:</label><br>
+            <input type="text" class="campo-form" id="armazenamento" name="armazenamento" placeholder="Como armazenar"><br><br>
+        
+            <label for="precaucoes">Precauções:</label><br>
+            <input type="text" class="campo-form" id="precaucoes" name="precaucoes" placeholder="Precauções especiais"><br><br>
+        
+            <label for="validade">Data de Validade:</label><br>
+            <input type="text" class="campo-form" id="validade" name="validade" placeholder="Data de validade"><br><br>
+        
+            <div id="anotacao-container" style="display:none;">
+                <h3 id="data-selecionada"></h3>
+                <textarea id="anotacao-texto" name="anotacao" rows="10" cols="78" placeholder="Digite sua anotação..."></textarea><br><br>
+            </div>
+            
+            <input type="submit" class="btn-enviar" value="Salvar Dados">
+        </form>
+
+    </div>
+
+
+    <script src="../js/agendamentos.js"></script>
+
+</body>
+
+</html>

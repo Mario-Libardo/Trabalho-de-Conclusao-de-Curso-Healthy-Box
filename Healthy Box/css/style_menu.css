@@ -1,0 +1,284 @@
+/* ============================
+   Estilo geral do corpo
+============================ */
+body {
+    margin: 0;
+    /* Remove as margens padrão do navegador */
+    font-family: Arial, sans-serif;
+    /* Fonte principal */
+    background-color: #d0e6f2;
+    /* Cor de fundo suave (azul claro) */
+}
+
+/* ============================
+   Estilo do cabeçalho (header)
+============================ */
+header {
+    background-color: #050a30;
+    /* Fundo azul escuro */
+    color: white;
+    /* Cor do texto no cabeçalho */
+    display: flex;
+    /* Usa Flexbox para layout flexível */
+    justify-content: space-between;
+    /* Espaço entre logo e menu */
+    align-items: center;
+    /* Alinha verticalmente ao centro */
+    padding: 5px 50px;
+    /* Espaçamento interno */
+}
+
+/* ============================
+   Estilo da logo (nome do site)
+============================ */
+.logo {
+    font-size: 24px;
+    /* Tamanho do texto */
+    font-weight: bold;
+    /* Negrito para destaque */
+}
+
+/* ============================
+   Estilo da lista de navegação (menu)
+============================ */
+nav ul {
+    list-style: none;
+    /* Remove marcadores padrão da lista */
+    display: flex;
+    /* Itens alinhados horizontalmente */
+    gap: 50px;
+    /* Espaço entre os itens */
+}
+
+nav ul li {
+    display: inline;
+    /* Itens do menu em linha */
+}
+
+/* Estilo dos links do menu */
+nav ul li a {
+    color: white;
+    /* Cor branca para os links */
+    text-decoration: none;
+    /* Remove sublinhado */
+    font-size: 20px;
+    /* Tamanho da fonte */
+}
+
+/* Estilo para link ativo (página atual) */
+nav ul li a.active {
+    text-decoration: underline;
+    /* Sublinhado */
+    font-weight: bold;
+    /* Negrito para destaque */
+}
+
+/* Estilo específico para o usuário */
+.usuario {
+    font-weight: bold;
+    /* Negrito */
+}
+
+
+/* ============================
+Estilo para itens de listas
+============================ */
+ul li {
+    list-style: none;
+    /* Remove marcadores */
+    padding: 10px;
+    /* Espaço interno */
+    margin: 5px;
+    /* Espaço externo */
+    transition: transform 0.3s;
+    /* Suaviza a transformação */
+}
+
+/* Efeito ao passar o mouse nos itens */
+ul li:hover {
+    transform: scale(1.2);
+    /* Aumenta tamanho em 20% */
+}
+
+/* ============================
+Estilo do conteúdo principal
+============================ */
+.content {
+    display: flex;
+    /* Layout flexível */
+    max-width: 1000px;
+    /* Largura máxima */
+    gap: 30px;
+    /* Espaço entre elementos */
+}
+
+/* Caixa de texto do conteúdo */
+.text-box {
+    max-width: 50%;
+    /* Ocupa metade da largura */
+}
+
+.text-box_how {
+    max-width: 70%;
+    /* Ocupa metade da largura */
+    align-items: end;
+}
+
+.text-box h1 {
+    font-size: 24px;
+    /* Tamanho do título */
+    font-weight: bold;
+    /* Negrito */
+}
+
+.text-box h2 {
+    font-size: 24px;
+    /* Tamanho do título */
+    font-weight: bold;
+    /* Negrito */
+}
+
+.text-box hr {
+    border: 1px solid black;
+    /* Linha preta */
+    width: 50%;
+    /* Metade da largura */
+    margin: 10px 0;
+    /* Espaço acima e abaixo */
+}
+
+.text-box_how hr {
+    border: 1px solid black;
+    /* Linha preta */
+    width: 50%;
+    /* Metade da largura */
+    margin: 10px 0;
+    /* Espaço acima e abaixo */
+}
+
+.text-box p {
+    font-size: 16px;
+    /* Tamanho do texto */
+}
+
+.text-box_how p {
+    font-size: 16px;
+    /* Tamanho do texto */
+}
+
+/* Caixa da imagem */
+.image-box img {
+    max-width: 120%;
+    /* Imagem pode ultrapassar largura do container */
+}
+
+/* =========================
+   MAIN
+========================= */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 60px;
+    /* Espaço entre as seções */
+}
+
+/* =========================
+   SEÇÃO PRINCIPAL
+========================= */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    width: 100%;
+    gap: 40px;
+}
+
+/* Caixa de texto */
+.text-box {
+    flex: 1;
+}
+
+.text-box h1 {
+    font-size: 32px;
+    color: #050a30;
+}
+
+.text-box hr {
+    width: 80px;
+    height: 3px;
+    background-color: #050a30;
+    border: none;
+    margin: 15px 0;
+}
+
+.text-box p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Caixa da imagem */
+.image-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   SEÇÃO COMO FUNCIONA
+========================= */
+.content_how {
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+    width: 100%;
+}
+
+.text-box_how h2 {
+    font-size: 26px;
+    color: #050a30;
+}
+
+.text-box_how hr {
+    width: 60px;
+    height: 3px;
+    background-color: #050a30;
+    border: none;
+    margin: 15px 0 25px 0;
+}
+
+.text-box_how h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* Lista */
+.lista-beneficios {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-beneficios li {
+    font-size: 17px;
+    margin-bottom: 12px;
+    padding-left: 10px;
+    transition: transform 0.2s ease;
+}
+
+.lista-beneficios li:hover {
+    transform: translateX(5px);
+}

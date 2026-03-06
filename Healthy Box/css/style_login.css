@@ -1,0 +1,182 @@
+/* ================================
+   Reset de estilos básicos
+================================ */
+* {
+    margin: 0;
+    /* Remove margens padrão */
+    padding: 0;
+    /* Remove preenchimento padrão */
+    box-sizing: border-box;
+    /* Inclui padding e border no tamanho total */
+    font-family: Arial, sans-serif;
+    /* Fonte padrão */
+}
+
+/* ================================
+   Estilo geral do corpo (body)
+   Inclui fundo com imagem e centralização do conteúdo
+================================ */
+body {
+    display: flex;
+    /* Flexbox para centralizar conteúdo */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    height: 100vh;
+    /* Altura total da janela */
+    background-image: url("../img/equipamento-medico-com-copia-espaco.jpg");
+    /* Imagem de fundo */
+    background-repeat: no-repeat;
+    /* Não repetir imagem */
+    background-position: center;
+    /* Centralizar imagem */
+    background-size: cover;
+    /* Cobrir todo o fundo */
+}
+
+/* ================================
+   Estilo do container principal do formulário
+================================ */
+.container {
+    background-color: #334155;
+    /* Cor do fundo do formulário */
+    padding: 30px;
+    /* Espaçamento interno */
+    border-radius: 8px;
+    /* Cantos arredondados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Sombra suave */
+    text-align: center;
+    /* Centraliza texto */
+    width: 320px;
+    /* Largura fixa */
+}
+
+/* ================================
+   Estilo do título do formulário
+================================ */
+h1 {
+    color: #fff;
+    /* Cor branca */
+    font-size: 24px;
+    /* Tamanho do texto */
+    margin-bottom: 20px;
+    /* Espaço abaixo */
+}
+
+/* ================================
+   Estilo dos labels (descrições dos campos)
+================================ */
+label {
+    color: #cbd5e1;
+    /* Cor clara */
+    font-size: 14px;
+    /* Tamanho pequeno */
+    display: block;
+    /* Ocupa linha toda */
+    text-align: left;
+    /* Alinha à esquerda */
+    margin-top: 10px;
+    /* Espaço acima */
+}
+
+/* ================================
+   Estilo dos campos de entrada (input)
+================================ */
+input {
+    width: 100%;
+    /* Ocupa toda a largura */
+    padding: 10px;
+    /* Espaçamento interno */
+    margin-top: 5px;
+    /* Espaço acima */
+    border: none;
+    /* Remove bordas padrão */
+    border-radius: 4px;
+    /* Cantos arredondados */
+    background-color: #475569;
+    /* Cor de fundo */
+    color: white;
+    /* Cor do texto */
+}
+
+/* Estilo do placeholder */
+input::placeholder {
+    color: #cbd5e1;
+    /* Cor clara para texto do placeholder */
+}
+
+/* ================================
+   Estilo do link "Esqueci a senha"
+================================ */
+.forgot-password {
+    display: block;
+    /* Ocupa linha toda */
+    color: #94a3b8;
+    /* Cor clara */
+    font-size: 14px;
+    /* Tamanho pequeno */
+    margin-top: 10px;
+    /* Espaço acima */
+    text-decoration: none;
+    /* Remove sublinhado */
+}
+
+/* Efeito ao passar o mouse */
+.forgot-password:hover {
+    text-decoration: underline;
+    /* Sublinhado ao passar o mouse */
+}
+
+/* ================================
+   Estilo geral dos botões
+================================ */
+button {
+    width: 100%;
+    /* Ocupa toda a largura */
+    padding: 10px;
+    /* Espaçamento interno */
+    margin-top: 10px;
+    /* Espaço acima */
+    border: none;
+    /* Remove borda */
+    border-radius: 4px;
+    /* Cantos arredondados */
+    font-size: 16px;
+    /* Tamanho do texto */
+    cursor: pointer;
+    /* Cursor de clique */
+}
+
+/* ================================
+   Botão de login
+================================ */
+.btn-login {
+    background-color: #2563eb;
+    /* Azul principal */
+    color: white;
+    /* Texto branco */
+}
+
+/* Efeito ao passar o mouse */
+.btn-login:hover {
+    background-color: #1d4ed8;
+    /* Azul mais escuro */
+}
+
+/* ================================
+   Botão de criar conta
+================================ */
+.btn-register {
+    background-color: #64748b;
+    /* Cinza azulado */
+    color: white;
+    /* Texto branco */
+}
+
+/* Efeito ao passar o mouse */
+.btn-register:hover {
+    background-color: #475569;
+    /* Cinza mais escuro */
+}

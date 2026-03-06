@@ -1,0 +1,231 @@
+/* ============================
+   Estilo geral do corpo da página
+============================ */
+body {
+    margin: 0;
+    /* Remove as margens padrão do navegador */
+    font-family: Arial, sans-serif;
+    /* Define a fonte principal */
+    background-color: #d0e6f2;
+    /* Cor de fundo suave (azul claro) */
+}
+
+/* ============================
+   Estilo do cabeçalho (header)
+============================ */
+header {
+    background-color: #050a30;
+    /* Fundo azul escuro do cabeçalho */
+    color: white;
+    /* Cor do texto no cabeçalho */
+    display: flex;
+    /* Usa Flexbox para layout flexível */
+    justify-content: space-between;
+    /* Espaço entre logo e menu */
+    align-items: center;
+    /* Alinha verticalmente ao centro */
+    padding: 5px 50px;
+    /* Espaçamento interno do cabeçalho */
+}
+
+/* ============================
+   Estilo da logo (nome do site)
+============================ */
+.logo {
+    font-size: 24px;
+    /* Tamanho do texto da logo */
+    font-weight: bold;
+    /* Texto em negrito */
+}
+
+/* ============================
+   Estilo da lista de navegação (menu)
+============================ */
+nav ul {
+    list-style: none;
+    /* Remove os marcadores padrão da lista */
+    display: flex;
+    /* Flexbox para alinhar os itens horizontalmente */
+    gap: 50px;
+    /* Espaçamento entre os itens do menu */
+}
+
+nav ul li {
+    display: inline;
+    /* Itens do menu exibidos em linha */
+}
+
+/* Estilo dos links do menu */
+nav ul li a {
+    color: white;
+    /* Cor branca para os links */
+    text-decoration: none;
+    /* Remove sublinhado padrão */
+    font-size: 20px;
+    /* Tamanho da fonte dos links */
+}
+
+/* Estilo específico para o link do usuário */
+.usuario {
+    font-weight: bold;
+    /* Negrito para destacar */
+}
+
+/* ============================
+   Estilo para a seção principal
+============================ */
+main {
+    display: flex;
+    /* Flexbox para centralizar conteúdo */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    padding: 50px;
+    /* Espaçamento interno */
+}
+
+/* ============================
+   Estilo geral para os itens de lista
+============================ */
+ul li {
+    transition: transform 0.3s;
+    /* Suaviza a animação de transformação */
+    list-style: none;
+    /* Remove marcadores de lista */
+    padding: 10px;
+    /* Espaçamento interno */
+    margin: 5px;
+    /* Espaçamento externo */
+}
+
+/* Efeito ao passar o mouse sobre os itens da lista */
+ul li:hover {
+    transform: scale(1.2);
+    /* Aumenta o tamanho em 20% */
+}
+
+/* ============================
+   Estilo para o link ativo (página atual)
+============================ */
+nav ul li a.active {
+    text-decoration: underline;
+    /* Sublinhado para indicar página ativa */
+    font-weight: bold;
+    /* Deixa o texto em negrito */
+}
+
+/* ============================
+   Layout principal de receitas
+============================ */
+
+main {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* Área da esquerda com textarea */
+#arquivo-container {
+    flex: 1;
+    max-width: 50%;
+}
+
+/* Lista de receitas à direita */
+#receitas-container {
+    flex: 1;
+    max-width: 45%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    max-height: 500px;
+}
+
+/* Itens da lista de receitas */
+#lista-receitas li {
+    background-color: #e6f0fa;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #050a30;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#update-section {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#update-section h2 {
+    color: #050a30;
+    margin-bottom: 25px;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* ============================
+   Campos do formulário
+============================ */
+#updateForm input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+#updateForm input:focus {
+    outline: none;
+    border-color: #050a30;
+}
+
+/* ============================
+   Botão do formulário
+============================ */
+#updateForm button {
+    width: 100%;
+    padding: 14px;
+    background-color: #050a30;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#updateForm button:hover {
+    background-color: #03124d;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    #update-section {
+        padding: 20px;
+    }
+
+    #updateForm input, #updateForm button {
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+
+

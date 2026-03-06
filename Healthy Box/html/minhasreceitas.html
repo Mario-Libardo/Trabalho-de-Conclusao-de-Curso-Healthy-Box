@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style_minhasreceitas.css">
+    <title>Minhas Receitas</title>
+</head>
+
+
+
+
+<body>
+    <header>
+        <div class="logo">Healthy Box</div>
+        <nav id="menu">
+            <ul>
+                <li><a href="menu.html">Novidades</a></li>
+                <li><a href="minhasreceitas.html">Minhas Receitas</a></li>
+                <li><a href="agendamentos.html">Agendamentos</a></li>
+                <li><a href="sobrenos.html">Sobre nós</a></li>
+                <li><a href="usuario.html">Usuário</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h2>Receitas Salvas</h2>
+
+    <main>
+
+        <div id="receitas-container">
+            <ul id="lista-receitas"></ul>
+        </div>
+
+
+
+        <div id="modal-receita" style="display:none;">
+            <div class="modal-conteudo">
+                <h3 id="modal-titulo"></h3>
+                <textarea id="modal-texto" rows="15" cols="60" style="height: 620px; width: 911px;"
+                    data-id=""></textarea>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="opcoes-container" style="display: none;">
+        <button type="button" id="btnEditar" onclick="habilitarEdicao()" class="btn-editar">Editar</button>
+        <button type="button" onclick="salvarEdicao()" class="btn-salvar" disabled>Salvar</button>
+        <button type="button" onclick="excluirReceita()" class="btn-excluir">Excluir</button>
+        <button type="button" onclick="fecharModal()" class="btn-modal">Fechar</button>
+    </div>
+
+
+    <script src="../js/minhasreceitas.js"></script>
+
+</body>
+
+
+</html>

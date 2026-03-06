@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/style_login.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <form class="login-form" method="POST" action="../backend/login.php" id="loginForm">
+            <h1>Faça seu Login</h1>
+        
+            <label for="user">Email</label>
+            <input type="text" id="user" name="email" placeholder="Email" required>
+        
+            <label for="password">Senha</label>
+            <input type="password" id="password" name="senha" placeholder="Senha" required>
+        
+            <a href="#" class="forgot-password">Esqueci a senha</a>
+        
+            <button type="submit" class="btn-login">Login</button>
+            <button type="button" onclick="criarConta()" class="btn-conta">Criar a Conta</button>
+        </form>
+
+    </div>
+
+    <script src="../js/index.js"></script>
+
+</body>
+
+</html>
